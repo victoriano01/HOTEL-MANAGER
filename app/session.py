@@ -1,0 +1,1 @@
+utilisateur = {"id": None, "nom": None, "role": None}
